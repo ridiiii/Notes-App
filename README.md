@@ -6,7 +6,7 @@ A multi-user notes service REST API built with **FastAPI**, **SQLAlchemy**, and 
 
 ### Core Features
 - **User Registration** (`POST /register`)
-- **User Login with JWT** (`POST /login`)
+- **User Login with JWT** (`POST /login`) 
 - **CRUD Operations on Notes** (`GET/POST/PUT/DELETE /notes`)
 - **Note Sharing** (`POST /notes/{id}/share`)
 - **OpenAPI Documentation** (`GET /openapi.json`)
