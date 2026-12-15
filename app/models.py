@@ -2,7 +2,7 @@ import uuid
 from datetime import datetime, timezone
 from sqlalchemy import Column, String, Text, DateTime, ForeignKey, Table
 from sqlalchemy.orm import relationship
-from app.database import Base
+from app.database import Base 
 
 
 # Association table for note sharing (many-to-many)
